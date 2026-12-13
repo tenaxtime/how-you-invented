@@ -23,8 +23,11 @@ Claude then, in order:
 8. checks every frame,
 9. lays the sound effects, and renders the 9:16 MP4.
 
-**Your voice:** read `shorts/<object>/vo.txt` (yourself, or with a natural AI voice like ElevenLabs; a robotic built-in voice makes the Short sound cheap) and save it as
-`shorts/<object>/voice.wav` (or .mp3 / .m4a). Leave a short pause between lines. Claude puts every cut on your read.
+**Your voice:** the one thing that is yours. Best: an ElevenLabs voice. With your own ElevenLabs API key
+(`ELEVENLABS_API_KEY`), Claude makes it for you with `scripts/voice_elevenlabs.py` and gets the exact time of every
+word; it uses your ElevenLabs credits, so it asks first. Or paste `shorts/<object>/vo.txt` into elevenlabs.io and save
+the MP3 as `shorts/<object>/voice.mp3`, or read it yourself (a short pause between lines) as `voice.wav`. Never a robotic
+built-in computer voice: it makes the Short sound cheap. Claude puts every cut on the voice.
 Until then you get a rough cut with sound effects and no voice.
 
 ## What you need
@@ -34,10 +37,12 @@ computer (a Homebrew Python, for example, needs a virtual environment first, and
 ffmpeg is easiest with Homebrew (brew.sh, then `brew install ffmpeg`). Optional: `yt-dlp` for the YouTube check
 (`brew install yt-dlp`, or `python3 -m pip install yt-dlp`). Rendering needs Google Chrome, or the engine's own
 Chromium: `cd engine && npx --no-install playwright-core install chromium`.
-Tested on a Mac with Apple Silicon. The scripts are written to run on Windows and Linux too, but only the Mac was tested.
+Works on macOS, Windows and Linux: the whole path (setup check, checkers, stills, film, sound effects, voice timing)
+is tested on all three. On Windows, type `python` where the steps say `python3`.
 
 Rendering takes a while: about 0.6 s a frame on an M-series Mac, so 10-15 minutes for a 37-second Short. Claude
-runs renders in the background.
+runs renders in the background. It needs a graphics card: a computer without one (or with a broken driver) draws the
+3D on the CPU, 10-60 s a frame, and the setup check tells you when that's happening.
 
 ## Examples inside
 `shorts/garage-door/` and `shorts/hammock/` are two finished scripts with their word clocks; their 3D scenes are
