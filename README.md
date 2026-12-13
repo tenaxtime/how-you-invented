@@ -4,9 +4,8 @@ A free skill folder. Open it in Claude Code, name an object, and Claude makes th
 the script, a 3D scene with real-looking people in a real place, every shot cut on the voice, captions and real
 recorded sound effects. The one thing that is yours is the voice.
 
-
 ## Download
-**[how-you-invented.zip](https://github.com/tenaxtime/how-you-invented/releases/latest/download/how-you-invented.zip)** (about 128 MB, from the latest release). The zip holds the whole folder, 3D people and textures included, so they stay out of git.
+**[how-you-invented.zip](https://github.com/tenaxtime/how-you-invented/releases/latest/download/how-you-invented.zip)** (about 134 MB, from the latest release). The zip holds the whole folder, 3D people and textures included, so they stay out of git.
 
 ## Use it
 1. Unzip `how-you-invented.zip` anywhere.
@@ -30,8 +29,11 @@ Until then you get a rough cut with sound effects and no voice.
 
 ## What you need
 Claude Code, Python 3.9+, Node 18+ and ffmpeg. The first thing Claude runs is a setup check
-(`python3 scripts/doctor.py`) that tells you exactly what to install if anything is missing. Optional: `yt-dlp` for
-the YouTube check (`pip install yt-dlp`).
+(`python3 scripts/doctor.py`) that tells you exactly what to install if anything is missing, worked out for your own
+computer (a Homebrew Python, for example, needs a virtual environment first, and the doctor says so). On a Mac,
+ffmpeg is easiest with Homebrew (brew.sh, then `brew install ffmpeg`). Optional: `yt-dlp` for the YouTube check
+(`brew install yt-dlp`, or `python3 -m pip install yt-dlp`). Rendering needs Google Chrome, or the engine's own
+Chromium: `cd engine && npx --no-install playwright-core install chromium`.
 Tested on a Mac with Apple Silicon. The scripts are written to run on Windows and Linux too, but only the Mac was tested.
 
 Rendering takes a while: about 0.6 s a frame on an M-series Mac, so 10-15 minutes for a 37-second Short. Claude

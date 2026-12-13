@@ -14,6 +14,10 @@ red_brick_03, white_stucco, and the sky HDRI.
 a CC0 model by Unity Fan. If your Short shows it, put this line in the description:
 `Car: "Car Concept" by Eric Chadwick / Darmstadt Graphics Group, CC BY 4.0`
 
+## Motion capture (engine/assets/anim/)
+Universal Animation Library 1 and 2 by Quaternius (quaternius.com), CC0 1.0 (public domain): the walk, push, carry,
+chop, sit, fall and other clips that `engine/motion.js` plays on the cast. Licence files sit next to the .glb files.
+
 ## three.js (engine/vendor/)
 three.js r170, Copyright 2010-2024 three.js authors, MIT licence.
 
