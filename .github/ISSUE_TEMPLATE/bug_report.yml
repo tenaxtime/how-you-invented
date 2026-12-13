@@ -1,0 +1,74 @@
+name: Bug report
+description: Something broke or didn't work while making a Short
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this! Don't worry if you're not sure about something, just pick "I don't know".
+  - type: dropdown
+    id: computer
+    attributes:
+      label: What computer are you on?
+      options:
+        - Mac
+        - Windows
+        - Linux
+        - Something else
+        - I don't know
+    validations:
+      required: true
+  - type: dropdown
+    id: ran-in
+    attributes:
+      label: Where did you use the skill?
+      options:
+        - Claude Code
+        - The Claude app (not Claude Code)
+        - Antigravity or Gemini
+        - Codex
+        - Something else
+        - I don't know
+    validations:
+      required: true
+  - type: dropdown
+    id: step
+    attributes:
+      label: When did it break?
+      options:
+        - While installing it, or in the setup check
+        - Writing the script
+        - Building the 3D scene
+        - Rendering the video
+        - Adding the voice
+        - The final video looks or sounds wrong
+        - Something else
+        - I don't know
+    validations:
+      required: true
+  - type: input
+    id: object
+    attributes:
+      label: Which object were you making a Short about?
+      placeholder: "the mailbox"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Just say it in your own words, like you'd tell a friend.
+      placeholder: "I asked it to make a Short about the mailbox, it wrote the script, then the render stopped at 40% and nothing happened."
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: The error message (if you have one)
+      description: |
+        Copy and paste any error or red text here. Can't find one? Ask Claude: "show me the full error and what the setup check says", then paste what it gives you. If you still can't find it, leave this empty.
+      render: shell
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots (optional)
+      description: Drag any screenshots in here.

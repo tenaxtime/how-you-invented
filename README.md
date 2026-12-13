@@ -52,5 +52,9 @@ runs renders in the background. It needs a graphics card: a computer without one
 It's a plain folder of instructions and scripts, so other AI agents that can run code on your computer should be able
 to follow `SKILL.md` too (`AGENTS.md` points them to it). Only Claude Code was tested.
 
+## Something broke?
+Open an issue here: [report a bug](https://github.com/tenaxtime/how-you-invented/issues/new?template=bug_report.yml). The form asks
+which computer and which app you used, and which step broke, so it can get fixed.
+
 Free to use and change for your own videos, monetised or not; not for resale. Full terms: `LICENSE`.
 Credits and licences for the 3D people, textures and models: `CREDITS.md`.
